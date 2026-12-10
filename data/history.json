@@ -1593,5 +1593,16 @@
   "pl_station": "Dyskont Paliwowy Zgorzelec",
   "pl_km": 3,
   "de_anzahl": 13
+ },
+ {
+  "ts": "2026-12-10T20:45:34.861Z",
+  "de_diesel": 1.989,
+  "de_e10": 1.769,
+  "pl_diesel": 1.57,
+  "pl_e10": 1.334,
+  "cz_diesel": null,
+  "pl_station": "Dyskont Paliwowy Zgorzelec",
+  "pl_km": 3,
+  "de_anzahl": 13
  }
 ]
